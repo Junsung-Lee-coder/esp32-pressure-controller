@@ -1,0 +1,64 @@
+# Exact dependency pins for the qualified native build; see the returned BUILD.json and versions.log.
+# Worker toolchain : python 3.12.15 (python-build-standalone 20261013, sha256 bbc902d4...80a1e) + platformio==6.1.19 (see requirements.lock.txt)
+# Arduino core     : framework-arduinoespressif32 3.20017.241212+sha.dcc1105b  == Arduino-ESP32 2.0.17 (ESP-IDF 4.4.7, GCC 8.4.0 esp-2021r2-patch5)
+# NOTE: core 2.0.x API (LEDC: ledcSetup/ledcAttachPin/ledcWrite(channel,..), NOT the 3.x ledcAttach(pin,..)); SPI2_HOST/SPI3_HOST ok.
+# NOTE: platform espressif32 6.12.0 declares framework "~3.20017.0" and esptool "~2.40900.0"; they are pinned below so a new registry
+#       patch release cannot change the build. toolchains are pinned exactly by the platform itself.
+# Reproducibility: with the two -ffile-prefix-map flags below, firmware.bin and firmware.elf are bit-identical across job dirs
+#       (verified: smoke-out/cyd_ili9341-repro-a vs -b). Without them firmware.bin differs only in the 2x32-byte ELF/image SHA-256 fields.
+
+# ---------- paste into platformio.ini (CYD: esp32dev, envs cyd_ili9341 / cyd_st7789) ----------
+[env]
+platform = espressif32 @ 6.12.0
+framework = arduino
+platform_packages =
+    platformio/framework-arduinoespressif32 @ 3.20017.241212+sha.dcc1105b
+    platformio/tool-esptoolpy @ 2.40900.250804
+lib_deps =
+    lovyan03/LovyanGFX @ 1.2.32
+    h2zero/NimBLE-Arduino @ 2.5.1
+build_flags =
+    -DCORE_DEBUG_LEVEL=0
+    -ffile-prefix-map=$PROJECT_DIR=/proj
+    -ffile-prefix-map=$PROJECT_PACKAGES_DIR=/pio/packages
+
+[env:cyd_ili9341]
+board = esp32dev
+board_build.flash_mode = dio
+board_build.partitions = min_spiffs.csv        ; 1.9 MB app slots on 4 MB flash; smoke app uses ~38 % of it
+build_flags = ${env.build_flags} -DPANEL_ILI9341
+
+[env:cyd_st7789]
+board = esp32dev
+board_build.flash_mode = dio
+board_build.partitions = min_spiffs.csv
+build_flags = ${env.build_flags} -DPANEL_ST7789
+
+# ---------- Seeed XIAO ESP32S3 remote project (separate platformio.ini, e.g. remote/platformio.ini) ----------
+[env:xiao_esp32s3]
+platform = espressif32 @ 6.12.0
+framework = arduino
+board = seeed_xiao_esp32s3
+platform_packages =
+    platformio/framework-arduinoespressif32 @ 3.20017.241212+sha.dcc1105b
+    platformio/tool-esptoolpy @ 2.40900.250804
+lib_deps =
+    h2zero/NimBLE-Arduino @ 2.5.1
+build_flags =
+    -DCORE_DEBUG_LEVEL=0
+    -DREMOTE_BUTTON_PIN=D3          ; or D10 (XIAO logical pins; D3=GPIO4, D10=GPIO9)
+    -ffile-prefix-map=$PROJECT_DIR=/proj
+    -ffile-prefix-map=$PROJECT_PACKAGES_DIR=/pio/packages
+
+# ---------- resolved package set (registry sha256 for the windows_amd64 worker; PlatformIO verifies these on download) ----------
+# platformio/platform/espressif32                 6.12.0                          sha256 83ef4f2c3acd6e4f4fb19a195b24a685add6fc023a7df512684059cb966b1816
+# platformio/tool/framework-arduinoespressif32    3.20017.241212+sha.dcc1105b     sha256 7dbcfb86f9dfd5ecf6c881ed8226239d9ef63f27e1e1a2ddd87a87762e2ffbc9
+# espressif/tool/toolchain-xtensa-esp32           8.4.0+2021r2-patch5 (win64)     sha256 abc98e1765139746154dc2927e3438eb7a65478909463210f4b5fb984cee0491
+# espressif/tool/toolchain-xtensa-esp32s3         8.4.0+2021r2-patch5 (win64)     sha256 c45a0427288d406a530a80f486fba7e77273f8152cb057cc48ef3aa64c085bf5
+# espressif/tool/toolchain-riscv32-esp            8.4.0+2021r2-patch5 (win64)     sha256 55c5c36593d87021ff19857d99da17a85fe4d708e77333e98ff54a8ac0ed1804   (pulled by the platform for every esp32 env, ULP only; 259 MB download)
+# platformio/tool/tool-esptoolpy                  2.40900.250804                  sha256 e15f7afad5b918667adf656a647f07cbffc8490a019a5d2b09bb42711d56f883
+# platformio/tool/tool-scons                      4.40801.0                       sha256 289b1abf389b730ab5a1018ed9fc84e22d301e0d16c64548eb9db5bf8ba59d06
+# lovyan03/library/LovyanGFX                      1.2.32                          sha256 d098d857a6d8ca7fc4f48e752b1d7e7a86f9cae2da3c023428f2c99897f15d8a
+# h2zero/library/NimBLE-Arduino                   2.5.1                           sha256 5a3aa3afab4e680ab9731cc0d83c731a74f9b3f7615acf0242e9b0422e239e02
+# esptool pip deps (pio-core/packages/tool-esptoolpy/_contrib, resolved at first install): see build/qualification/package-contrib-pydeps.txt
+# Linux sha256s of the same toolchains: build/qualification/registry-package-sha256.json

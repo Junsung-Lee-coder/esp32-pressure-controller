@@ -1,0 +1,14 @@
+--- a/highint_hdl.S
++++ b/highint_hdl.S
+@@ -83,10 +83,8 @@
+     movi    a3, TIMG_WDT_WKEY_VALUE
+     s32i    a3, a2, TIMG1_WDTWPROTECT_OFFSET    /* disable write protect */
+     memw
+-    l32i    a4, a2, TIMG1_INT_CLR_OFFSET
+-    memw
++    /* Modified from ESP-IDF v4.4.7: write only this interrupt's own clear bit. The vendor read of this write-only register and its OR are removed, so no read value can reach the T0 or T1 clear bits. */
+     movi    a3, 4
+-    or      a3, a4, a3
+     s32i    a3, a2, TIMG1_INT_CLR_OFFSET        /* clear 1st stage timeout interrupt */
+     memw
+     movi    a3, 0

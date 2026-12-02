@@ -1,0 +1,555 @@
+{
+ "generator": {
+  "freetype": "2.13.3",
+  "gamma": 0.8,
+  "pillow": "11.1.0",
+  "raqm": true,
+  "script": "tools/ui/mkfont.py",
+  "script_sha256": "e6052d54db22750ffc21e31438894cf3975eab32f61a8935a313e9b5a9a5b493"
+ },
+ "inputs": {
+  "extra_scan": {
+   "extra_non_ascii_chars": 389,
+   "files": [
+    {
+     "non_ascii_chars": 84,
+     "path": "lib/pc_core/src/pc_app.cpp",
+     "sha256": "31ea681e540bbe0a33c08244934bfeca6d0ca209fd802d53c8fd3a2c2852233e"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_bmp280.cpp",
+     "sha256": "dca2cdb40636b2a314988bb13b76fe52f57a6ac1811a5474d2869ce663a0b1cb"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_console.cpp",
+     "sha256": "1fc017db46950f1bd38230a9597a7dbc0a42d6aa30175372dcfd983cebe5d194"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_current.cpp",
+     "sha256": "0e65b79b5e11ccae110c8bdfb90f9781dee0140dee4464b0e7fc85439d3c15df"
+    },
+    {
+     "non_ascii_chars": 210,
+     "path": "lib/pc_core/src/pc_engine.cpp",
+     "sha256": "838edfcdd57eedd0ab04f68a120186c5224e8648064cfd09fac61a75b454e807"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_fs_host.cpp",
+     "sha256": "fb383ab1c6de87fd0bcf3cf1b78d2a338fc629b0d253fa86572afbb740df4751"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_history.cpp",
+     "sha256": "9983024c5cf75ed6053418420b6d1e03e75a336eca376540f7de0f6592edf284"
+    },
+    {
+     "non_ascii_chars": 43,
+     "path": "lib/pc_core/src/pc_profile.cpp",
+     "sha256": "5e09c4d8e8315cc4fb3cafb8e3ac37e9ca0857769839a20caabea8e88d4f9944"
+    },
+    {
+     "non_ascii_chars": 35,
+     "path": "lib/pc_core/src/pc_recorder.cpp",
+     "sha256": "2641134637154ed006e40ef21010684923876946bdfef94e041c48c287152e91"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_store.cpp",
+     "sha256": "18bdaa191bd4bbb6f97b65ea17034e3af616fd96c4e37e24c67a8120911d2af5"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_app.h",
+     "sha256": "beb54a44b261bc36f2d087bef3662cf45257e7e85a4eb33af44b2d6de32b92d2"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_bmp280.h",
+     "sha256": "14b049c6cfbe265e29840656f67383f6cabd86e8c06e6d5d045b0d0481cccf3c"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_conn.h",
+     "sha256": "3bc0bc2fac2c27f1fa7741690cb6065fe321b59216b3048fa5ed9a3d09749344"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_console.h",
+     "sha256": "e729ad42b70131b69b88047760cb8081d7a9d783ce1444c745d98605a07dda15"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_current.h",
+     "sha256": "3a0e4129871d8b7e9afd337c2e5bc603de4c00c49573462145f72e37b6d09e47"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_current_trace.h",
+     "sha256": "9ece2a7dd1d33eaab5f1139d09a5a39a02739532ba3758e9bde9a1f5481faf63"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_cutoff.h",
+     "sha256": "c27ee8f0b2c4c3a7ff371adc29666649472de8d2e6866497227fd77a4b0a9416"
+    },
+    {
+     "non_ascii_chars": 38,
+     "path": "lib/pc_core/src/pc_engine.h",
+     "sha256": "b1498c297611fbfbbf6ea2ea05dc35b030ab573d0c9605db6630d902e2c809cb"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_filtered_endpoint.h",
+     "sha256": "724ec8bfa6fe6e8f9bba8b2ca8c5bf9d28c48d7202033c34cb61f4dac96805ca"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_fs.h",
+     "sha256": "1f6471d72043a981381e9e6754a54f383c2e7f95c3909d31da2ceed764c6a3cb"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_fs_host.h",
+     "sha256": "2ab0f5ca7f97ab2793eb1b081aecb3b54ce58af5875e60457b8ad1f40bc8fceb"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_hal.h",
+     "sha256": "cecf96b6d9840e7656f2cb68dd134f35cd65301f75e961ea96b0b1d89a405189"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_history.h",
+     "sha256": "176bec85c9279aab7ea6aa9fb705529520de0e88b8de99e569a4935c95fbf5f5"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_i2c.h",
+     "sha256": "7464e4e20ef9d1e11a9bf7897786de452fa0d6d4c81e8a89ab97c73386be0ee7"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_native_duty.h",
+     "sha256": "12b7c9236d6812758a63fe80eb14d0fa7a009b3b0da40956ae2b19cb3bda1cae"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_pair_accept.h",
+     "sha256": "2a4c4a855a659f284d1ad39c6701cd8f3666d7370cde574f1552707fd0325b37"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_pid.h",
+     "sha256": "3f84beecec898bf2d7688e41f9c8c421974420ab41fc9193304e8ff8e5a5159e"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_profile.h",
+     "sha256": "461561676484fd70c9a8a177c00bac791f2b28d366a0b796e8651ebf15ea73d0"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_qualification.h",
+     "sha256": "1c5f3e2676d6ea421b0039ee13473d4d3e13ac7d6bbfdcc6cc8f18c3e1b29875"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_rate.h",
+     "sha256": "9ab75d498b399945f2d6e1a3004f2c6ac0af8fcc7308ea5b9bc87ed84367df9e"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_recorder.h",
+     "sha256": "7257c0568cb3f4609ca26459cf5353717239af5391c3560e7c4812268c81cdbc"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_rfw_trace.h",
+     "sha256": "9eb350a397e116eef1dfeca305b7746312c6693504afb004ce25f72e9ab88b91"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_slot.h",
+     "sha256": "402db3c8ee3c84b183736db586d55fd0f0863d79eaff81ae922fa39d412c5b10"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_store.h",
+     "sha256": "5d724b65d33bf49de7f0906bb06f7e48e00024c388fec8bf2459c3160dfd5ef8"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_tune_diag.h",
+     "sha256": "eb9edc5be544ca7669522b41ade4278bc314aea27cd16cdc5f04b51756653f68"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_tune_trace.h",
+     "sha256": "a5f02d3b3b754810e476e0a80c06131edf02692bc3726b004afbcf1f2122f807"
+    },
+    {
+     "non_ascii_chars": 8,
+     "path": "lib/pc_core/src/pc_types.h",
+     "sha256": "9de0f23ba7ab22f20573cd132d81983503611cb8e95dd8a879d433db49929974"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_core/src/pc_ui_backend.h",
+     "sha256": "b177f597b696bb1f71b73877797180d3aac9f17b2065a9015e0ad22ed889a72a"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_ui/src/pc_font.cpp",
+     "sha256": "f94d82e84195d77f2730db879e70ac0c2c682c24ebc6637a746dfeef14753424"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_ui/src/pc_touchcal.cpp",
+     "sha256": "77eba41db161c60621f1d9eca7dbda72a63a991785f056533895c6fb97c1435d"
+    },
+    {
+     "non_ascii_chars": 17,
+     "path": "lib/pc_ui/src/ui_authoring.cpp",
+     "sha256": "b366f97a33e61c20ec852350783fb161a58589b03a9b61d24db9fd6b8e8e6373"
+    },
+    {
+     "non_ascii_chars": 68,
+     "path": "lib/pc_ui/src/ui_autotune.cpp",
+     "sha256": "9f0d1dd1527487c3625c96e4a71b7945b268cdb6bd456779dfd21fac62cff445"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_ui/src/ui_core.cpp",
+     "sha256": "fb9e5a414bdabe377ccdd965c07003e1c004f21e38bbfa9ed7bc2d315dc6f8da"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_ui/src/ui_graph.cpp",
+     "sha256": "352195d6261e186a3dbe22a295561da7b3f1cb224d0b9fda14aafb8f390b33e0"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_ui/src/ui_modals.cpp",
+     "sha256": "e6ba97c281ae6cd80639858a175637d1fcf6ccda49967dc0841861fef3cc8454"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_ui/src/ui_raw_input.cpp",
+     "sha256": "e6c64b8baa62488a4c88582b7ad523fa1648cc96e497cfc9ed0075166a984f55"
+    },
+    {
+     "non_ascii_chars": 33,
+     "path": "lib/pc_ui/src/ui_screens_a.cpp",
+     "sha256": "3ff8c5372344968498d52d72a2de1e999112049f351912611e13fc45a1436290"
+    },
+    {
+     "non_ascii_chars": 7,
+     "path": "lib/pc_ui/src/ui_screens_b.cpp",
+     "sha256": "a49daa8e12fb10cb01b31d9e61507398c383d1bf2ced5c5edda1e0cff10e903f"
+    },
+    {
+     "non_ascii_chars": 5,
+     "path": "lib/pc_ui/src/ui_screens_c.cpp",
+     "sha256": "0c05d1e8378b5fc35ef2685f28f19b3e4f79f4007487c771996bf47af49b6b95"
+    },
+    {
+     "non_ascii_chars": 22,
+     "path": "lib/pc_ui/src/ui_screens_form.cpp",
+     "sha256": "b0853b651ac9b242c44b36708fee2ef90377779dc82d4a318e4012f8b190504d"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_ui/src/ui_settings322.cpp",
+     "sha256": "0dc37756ac57d4d7335451bcbfb78cf168cca6c89c5bbdb9866bb129edefc3b5"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_ui/src/pc_font.h",
+     "sha256": "3ae3709edbc667515ba5df9a7103ed0480b1fcfe936fc3e9d8e988fc06cb6b35"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_ui/src/pc_hostfb.h",
+     "sha256": "0063dcd4f729d40540659ea51a9f6569dfa9cec988d1cb647c56dc3b52910ec7"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_ui/src/pc_raw_touch.h",
+     "sha256": "beaeccc96f683d34efbe480e088a9d04f37c1b0174621a937d8a20e8041adcfa"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_ui/src/pc_renderer.h",
+     "sha256": "25b2cd723d615dcc6fdcc2937a64311655b0e1375b314175d49ffc4c52c67513"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_ui/src/pc_touch_map.h",
+     "sha256": "69f7e57a5d21301d9f5d68f4ae3425e17de5a36369264341825588cac46ad10c"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_ui/src/pc_touch_store.h",
+     "sha256": "8718b31d1c70d15261cdfebe061f4daee1c006dc95b936ae24149bd62a27ab26"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_ui/src/pc_touchcal.h",
+     "sha256": "75186c1b755aeb0f286fb273a42b78992ac8aa8f7d665311c3f8e96bf1cbd617"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_ui/src/pc_ui.h",
+     "sha256": "c1fa3aa5a8b5a27c8dc63f9215861f0b221908c92866496edd0f71b1d363e7cc"
+    },
+    {
+     "non_ascii_chars": 111,
+     "path": "lib/pc_ui/src/ui_catalog322.h",
+     "sha256": "daf7e84c197654eaba7ff00dd9a4f4aade7e84298357297fc8bdb9e731bb610b"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_ui/src/ui_ids.h",
+     "sha256": "2c4ffcb194bc890e08e339db6a02fc4b6d1605b33e6dae9ce426285265a646c9"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_ui/src/ui_numfmt.h",
+     "sha256": "bee4d51dae6dc70419fcfef340dda4ff1aea4bca95f47cda7c44d8f33d34685f"
+    },
+    {
+     "non_ascii_chars": 79,
+     "path": "lib/pc_ui/src/ui_parameters.h",
+     "sha256": "8b592a816d91ad4ee7523719b9a198e680cf6bf2af33667de8bf988e470d79b4"
+    },
+    {
+     "non_ascii_chars": 369,
+     "path": "lib/pc_ui/src/ui_strings.h",
+     "sha256": "06d16a86083b52ad16ed96cce9acc6b7279298347c512e68b0521187bd531f15"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_ui/src/ui_theme.h",
+     "sha256": "82a107d8e1fd001914e01adea55df023a8ed69e93a48fd842eb3a34fc5466d15"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "lib/pc_ui/src/ui_util.h",
+     "sha256": "2befeea6c8a97598e9a8ff1732f24dc54976539e18b410f5f3520f2efc6034f3"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "src/main.cpp",
+     "sha256": "60166c63cd45a2f0a62f6897c8956fef88d1a2c983ecc21e0960bbd6781db6e1"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "src/xiao.cpp",
+     "sha256": "3898b3c0c50ca98822aeb78aa5157fad518887a0679b160a71a3ce7eda4e33c9"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "src/board_profile.h",
+     "sha256": "d88f8cf780b15bb4b7dfd8f7eb7ef65374342d0417dd64a3da636f87f2b8bd01"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "src/native_qualification.h",
+     "sha256": "8ac04921fe9803a6c36eb7d86097850b5842d9b0c0b36414e9cfca11954d85d6"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "src/ota_boot_guard.h",
+     "sha256": "5ecabeffdfff1efab02d2915a942a71dfb6562a75f972cf4955b048554a37a39"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "src/ota_ca_bundle.h",
+     "sha256": "b662169cad18224a819d297985fad52691153589ceefc244196a322f318faf0e"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "src/ota_cooperation.h",
+     "sha256": "283f10ad68b4422f4438beeed00caac99e9361cdf4cda156effb127fff0a94d2"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "src/ota_feed_config.h",
+     "sha256": "ccb077a8e78f5f85de7bc5d5954a80d9a49709e946a4d5977e998f793d9c0098"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "src/ota_radio.h",
+     "sha256": "d97bb5373da815db5adf7a1299bd92fa45689bf1cd2db47d02c37b45c5dbe63d"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "src/ota_roots.h",
+     "sha256": "1098b12f38fa1018b3fc705d55fa0d62913593d945771c60ad4ef6bd16ebcc52"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "src/pc_maint.h",
+     "sha256": "504aab1d62c36258decba58b2e2d217c3f7955db8be362b6afb5ef74df9a60c1"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "src/product_version.h",
+     "sha256": "9630e0fbcad02b4a027f671538d3a762efe0a43799fd00a0f9951398ba5fbbcf"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "src/r322_native.h",
+     "sha256": "ce8681215495bc33464c1ae806de466033b00ac6bfc9c246446744c591773584"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "src/r3_ble_test.h",
+     "sha256": "8916f7fb5f24d837ee31d5937451bc397ee641ddfb6d51c49516692219db2c96"
+    },
+    {
+     "non_ascii_chars": 53,
+     "path": "src/r3_native.h",
+     "sha256": "8e72321b5be79d1d15f9c9196c5fb73d008ee47bb40b918a4b760798d140f410"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "src/remote_version.h",
+     "sha256": "68a0d9f4de6291f3b300ee145dae511da0c3a9b0a0be771c3e15ccc7a56cf363"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "src/servo_hal.h",
+     "sha256": "5cf065c7ee1a8d69e505ef886d9d4d524c2e2f5dcfee262345cac5907996e9ed"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "src/servo_neutral_rmt.h",
+     "sha256": "2ef3b88041ab2eb34f050ad226305521cfa8038051925be9cdf4e85f1f4c6144"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "src/servo_trial_rmt.h",
+     "sha256": "bfdf7d8c062a27520cf42b4bb1151122063824bc771d478262786d5926149028"
+    },
+    {
+     "non_ascii_chars": 0,
+     "path": "src/touch_emulation.h",
+     "sha256": "19dfca0eecfb87fbc5d3d463ef7e698dbea6fb731ba24342924639660b776877"
+    }
+   ],
+   "rendered_in": [
+    "F12",
+    "F14",
+    "F16",
+    "F16B",
+    "F20B"
+   ]
+  },
+  "fonts": [
+   {
+    "index": 1,
+    "name": "Noto Sans CJK KR",
+    "name_records": {
+     "0": "© 2014-2021 Adobe (http://www.adobe.com/).",
+     "1": "Noto Sans CJK KR",
+     "13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+     "14": "http://scripts.sil.org/OFL",
+     "2": "Regular",
+     "5": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603"
+    },
+    "path": "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+    "sha256": "b76b0433203017ca80401b2ee0dd69350349871c4b19d504c34dbdd80541690a",
+    "size": 19484784
+   },
+   {
+    "index": 1,
+    "name": "Noto Sans CJK KR",
+    "name_records": {
+     "0": "© 2014-2021 Adobe (http://www.adobe.com/).",
+     "1": "Noto Sans CJK KR",
+     "13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+     "14": "http://scripts.sil.org/OFL",
+     "2": "Bold",
+     "5": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603"
+    },
+    "path": "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc",
+    "sha256": "faa5f3656a78b2e2d450d27fe8382c778bc2b6bb5ea29c986664a6a435056ceb",
+    "size": 20050760
+   }
+  ],
+  "license": {
+   "package": "fonts-noto-cjk",
+   "package_version": "1:20240730+repack1-1",
+   "path": "/usr/share/doc/fonts-noto-cjk/copyright",
+   "sha256": "849f4ea9c214fa4ac3593b770c699f387534b11ce671264c1b10d85bdcb5997b"
+  },
+  "license_source": {
+   "path": "/usr/share/doc/fonts-noto-cjk/copyright",
+   "sha256": "849f4ea9c214fa4ac3593b770c699f387534b11ce671264c1b10d85bdcb5997b"
+  },
+  "strings_header": {
+   "path": "lib/pc_ui/src/ui_strings.h",
+   "sha256": "06d16a86083b52ad16ed96cce9acc6b7279298347c512e68b0521187bd531f15",
+   "strings": 810
+  }
+ },
+ "output": {
+  "bitmap_bytes": 267155,
+  "flash_total_bytes": 291721,
+  "fonts": {
+   "D40": {
+    "bitmap_bytes": 5454,
+    "glyphs": 17,
+    "hangul": 0,
+    "px": 40,
+    "table_bytes": 170
+   },
+   "F12": {
+    "bitmap_bytes": 30496,
+    "glyphs": 486,
+    "hangul": 382,
+    "px": 12,
+    "table_bytes": 4860
+   },
+   "F14": {
+    "bitmap_bytes": 40091,
+    "glyphs": 486,
+    "hangul": 382,
+    "px": 14,
+    "table_bytes": 4860
+   },
+   "F16": {
+    "bitmap_bytes": 51095,
+    "glyphs": 486,
+    "hangul": 382,
+    "px": 16,
+    "table_bytes": 4860
+   },
+   "F16B": {
+    "bitmap_bytes": 52812,
+    "glyphs": 486,
+    "hangul": 382,
+    "px": 16,
+    "table_bytes": 4860
+   },
+   "F20B": {
+    "bitmap_bytes": 87207,
+    "glyphs": 486,
+    "hangul": 382,
+    "px": 20,
+    "table_bytes": 4860
+   }
+  },
+  "glyph_table_bytes": 24470,
+  "header": "assets/font_ko_data.h",
+  "header_bytes": 1440875,
+  "header_sha256": "90cae921769cab221350df9a35d9288c2d53e0e64fe33e29778abbd86b9f3077",
+  "license": "assets/FONT_LICENSE.txt",
+  "license_sha256": "0bff8b6a864e0edbc15509a94005deb208c43695fde3e8096390f48e345e7055"
+ }
+}

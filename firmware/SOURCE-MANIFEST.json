@@ -1,0 +1,1600 @@
+{
+ "schema": "esp32-pressure-controller-source-manifest/1",
+ "release": {
+  "tag": "v0.1.52",
+  "assets": {
+   "app.bin": {
+    "bytes": 1790400,
+    "sha256": "306edbfd607265939d9f689ea1e01a3544ca79129ebe5f1daf234181cffa254e"
+   },
+   "remote-xiao-d3.bin": {
+    "bytes": 730240,
+    "sha256": "4df5d132b9cc4df73e2d6a588adb407c0e66bc39163bd42c7f86c1416127306a"
+   },
+   "remote-xiao-c3-d3.bin": {
+    "bytes": 774160,
+    "sha256": "f92f519ce2fd9f5021f7dc2aee71e7e2e4c5278a9b0a46efd9afbd69a2c76ef2"
+   },
+   "ota-manifest.json": {
+    "bytes": 330,
+    "sha256": "398882540b36b8df64f5cb4c29e010f2b0dc3f52964241572cacd97faf61a0ff"
+   },
+   "remote-xiao-d3.json": {
+    "bytes": 342,
+    "sha256": "76daece11cd822a13c26af5b19edaa76db45696a01dc4b1ad6972b7ea7470d0a"
+   },
+   "remote-xiao-c3-d3.json": {
+    "bytes": 348,
+    "sha256": "7079407db6a81314c14bcef52869648b721f56f0ab3365ce7dec5551db545aa2"
+   },
+   "SHA256SUMS": {
+    "bytes": 1328,
+    "sha256": "bdb2a3979c7d151f418bd60a67090b948d6ba23e131e7ac4c3b33984ea00cecc"
+   }
+  }
+ },
+ "targets": [
+  {
+   "image": "app.bin",
+   "version": "ESP32-PC-v0.1.52",
+   "code": 152,
+   "dir": "firmware/main",
+   "env": "cyd_st7789",
+   "build_receipt_tree_sha256": "28949f5e0c2519ead5af4e78860b24fba368babd5d4791de62fa1590fe145008",
+   "build_receipt_files": 203
+  },
+  {
+   "image": "remote-xiao-d3.bin",
+   "version": "PC-REMOTE-v0.1.10",
+   "code": 110,
+   "dir": "firmware/remote",
+   "env": "xiao_d3",
+   "build_receipt_tree_sha256": "09633fc6e43b8903763d5e2f395fa61807fcedc19c4886b164e91d0796161ca9",
+   "build_receipt_files": 548
+  },
+  {
+   "image": "remote-xiao-c3-d3.bin",
+   "version": "PC-REMOTE-C3-v0.1.3",
+   "code": 3,
+   "dir": "firmware/remote",
+   "env": "xiao_c3_d3",
+   "build_receipt_tree_sha256": "09633fc6e43b8903763d5e2f395fa61807fcedc19c4886b164e91d0796161ca9",
+   "build_receipt_files": 548
+  }
+ ],
+ "build_receipt_tree_sha256_note": "SHA-256 of the source tar that was uploaded to the build machine for the release build",
+ "changed_from_build_receipt": {
+  "firmware/main/.tls-closure/TLS-CLOSURE.json": {
+   "what": "private path prefixes redacted; checked archive hash field updated",
+   "receipt_sha256": "7531a49d4757641be1ea72044561577ccf3149af856969eeed03e504ba79d5a0",
+   "published_sha256": "667ed5e03a737227b7ff5e3553ec3b9e86b2987a87ff176a96500f18eef18510",
+   "field_update": {
+    "private_archive_SHA256": [
+     "0da895022eb70ba9ac33a7f07f8ddf91dffa682f8335427e7b298c6f8cfd1a7a",
+     "1924115ad24ba779846f09b06264725f1152bc777c4d135cb2ec4a9dcadee727"
+    ]
+   }
+  },
+  "firmware/main/.tls-closure/libmbedtls_2.a": {
+   "what": "same-length redaction of the build host account name in DWARF path strings",
+   "receipt_sha256": "0da895022eb70ba9ac33a7f07f8ddf91dffa682f8335427e7b298c6f8cfd1a7a",
+   "published_sha256": "1924115ad24ba779846f09b06264725f1152bc777c4d135cb2ec4a9dcadee727"
+  },
+  "firmware/main/sdk_overlay/tls/ACCEPTED-CRYPTO.json": {
+   "what": "private path prefixes redacted; checked archive hash field updated",
+   "receipt_sha256": "7f1645ad7e55492259cc609dac3ca53cb91d6875dfc9a0dc3a507fa91504895f",
+   "published_sha256": "01485d8fe3782c08c90f01bcfff08a36920f996b6573720823e4d09f9885acfe",
+   "field_update": {
+    "private_archive_SHA256": [
+     "e95870945a15e9002e276b9f6cae3552ba01beae6e534fc567abf167ea93fc1b",
+     "aaa1786c699ae9282d22ad8a6cd4614b3e237898d5ef69340c91e183aceafdfc"
+    ]
+   }
+  },
+  "firmware/main/sdk_overlay/tls/PROVENANCE.json": {
+   "what": "private path prefixes redacted",
+   "receipt_sha256": "cfd8479e6883ae4015c96bb5b6051b7b727a682a17358858415ae7e7b97d2dbd",
+   "published_sha256": "c58483fe430205affa2d11ef393e565db2d495bc4403e9c91a488d65336f8fce"
+  },
+  "firmware/main/sdk_overlay/tls/libmbedcrypto.a": {
+   "what": "same-length redaction of the build host account name in DWARF path strings",
+   "receipt_sha256": "e95870945a15e9002e276b9f6cae3552ba01beae6e534fc567abf167ea93fc1b",
+   "published_sha256": "aaa1786c699ae9282d22ad8a6cd4614b3e237898d5ef69340c91e183aceafdfc"
+  },
+  "firmware/main/src/r322_native.h": {
+   "what": "bench-only LAN address (compiled only with PC_BENCH_PRIVATE_FEED, not defined for the product) replaced by RFC 5737 placeholder 192.0.2.1; line count unchanged",
+   "receipt_sha256": "67b1050e4d51e9704c246068ef01f5125c01c71e0123cd943c286e24e398b658",
+   "published_sha256": "5985531c34915ed026fd33962001308992bd6b77da26244490d8949cfd320108"
+  },
+  "firmware/remote/platformio.ini": {
+   "what": "reduced to the two published envs; xiao_c3_d3 written without extends (same effective options as the receipt env)",
+   "receipt_sha256": "5753ae45d43d8bfbcf6660563b46a50858088eae9b4a201f144ee406f1168d91",
+   "published_sha256": "66f3d93bb947994ada71fc483ca81785db47968ba3e9d7c30899a8c4742e5b97"
+  }
+ },
+ "remote_receipt_files_not_published": 504,
+ "files": {
+  "firmware/main/.tls-closure/TLS-CLOSURE.json": {
+   "sha256": "667ed5e03a737227b7ff5e3553ec3b9e86b2987a87ff176a96500f18eef18510",
+   "bytes": 853028,
+   "mode": "0o644",
+   "same_as_build_receipt": false
+  },
+  "firmware/main/.tls-closure/libmbedtls_2.a": {
+   "sha256": "1924115ad24ba779846f09b06264725f1152bc777c4d135cb2ec4a9dcadee727",
+   "bytes": 1252002,
+   "mode": "0o644",
+   "same_as_build_receipt": false
+  },
+  "firmware/main/LGPL-LINKING-PERMISSION.txt": {
+   "sha256": "c189651fb300da5cf40a9ee5c45098b606f55a44caf768000c323a89a1c625e8",
+   "bytes": 1515,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/LICENSE": {
+   "sha256": "ffcca38841adb694b6f380647e15f17c446a4d1656fed51a1e2041d064c94cc8",
+   "bytes": 4563,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/NOTICE": {
+   "sha256": "d565976bbbfc7774740e67b9b8bf9189ab4291f058487e09e8721b2e30793dfc",
+   "bytes": 538,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/assets/FONT_LICENSE.txt": {
+   "sha256": "0bff8b6a864e0edbc15509a94005deb208c43695fde3e8096390f48e345e7055",
+   "bytes": 17240,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/assets/font_ko_data.h": {
+   "sha256": "90cae921769cab221350df9a35d9288c2d53e0e64fe33e29778abbd86b9f3077",
+   "bytes": 1440875,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/assets/font_manifest.json": {
+   "sha256": "520420c7e49ca7aaf4220503329f9d1821319efd2be875ff06dd5b6d91ed4a78",
+   "bytes": 17906,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/WiFiClientSecure/library.json": {
+   "sha256": "53d1f25151978657a1d606ad1921879208b73a218ad0f9d396d42a57e5e7230f",
+   "bytes": 256,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/WiFiClientSecure/src/WiFiClientSecure.cpp": {
+   "sha256": "50c05f732e7ab127f62c4cb4f45c41849716c8316a5a568034f66502fe1c5354",
+   "bytes": 9467,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/WiFiClientSecure/src/WiFiClientSecure.h": {
+   "sha256": "5c1905ee52d2e9b7568a54e75f257918926997ac029e39d7410c17580a006852",
+   "bytes": 4308,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/WiFiClientSecure/src/esp_crt_bundle.c": {
+   "sha256": "d701a39b1cff033a59034f4cbdfb8847d58413e329258504240697aec0ba2117",
+   "bytes": 11586,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/WiFiClientSecure/src/esp_crt_bundle.h": {
+   "sha256": "c2d1f492b61e746937c0e4d7e0833fa04cba354c48b8ce16e8ce9f61c4b68e47",
+   "bytes": 2146,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/WiFiClientSecure/src/ssl_client.cpp": {
+   "sha256": "a33fdcf22ddc1a4f0c55c69658c6bc5d8f9b50588e1efba827a46abd4bb32ea7",
+   "bytes": 20333,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/WiFiClientSecure/src/ssl_client.h": {
+   "sha256": "f5d8238c29d1ad27fe447494896a233f34c5f9b3cd8e4cb97b2c4a84f7717227",
+   "bytes": 1669,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/library.json": {
+   "sha256": "4035b97238f5696c551cc59ed3b8831c5aac960cae40bca9b6532e44bf51583c",
+   "bytes": 132,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_app.cpp": {
+   "sha256": "3a1b22005f459d3f3b4253d1c91ef9bb5bdf176496bee024c7dc08e6b033f936",
+   "bytes": 88551,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_app.h": {
+   "sha256": "94ffeaf81cd2ce3f2cc11bf1c650f4a509f8ae400172b5293ca1d042ee569bf1",
+   "bytes": 25486,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_bmp280.cpp": {
+   "sha256": "dca2cdb40636b2a314988bb13b76fe52f57a6ac1811a5474d2869ce663a0b1cb",
+   "bytes": 8692,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_bmp280.h": {
+   "sha256": "14b049c6cfbe265e29840656f67383f6cabd86e8c06e6d5d045b0d0481cccf3c",
+   "bytes": 5439,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_conn.h": {
+   "sha256": "56e31fde568edb609347168d398d4d3a0b3d2f9013a1849dfedaada2c713e7d6",
+   "bytes": 6116,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_console.cpp": {
+   "sha256": "09d8aca13489ea5e29044a5321ef1fbaf96e116c3bc1f375ffa9318ebe3d659d",
+   "bytes": 92086,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_console.h": {
+   "sha256": "2bcf2881f6da9b6a0f0434334c577d8a36a98ad4df6434dc58dceb2b07de8388",
+   "bytes": 6277,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_current.cpp": {
+   "sha256": "0e65b79b5e11ccae110c8bdfb90f9781dee0140dee4464b0e7fc85439d3c15df",
+   "bytes": 1244,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_current.h": {
+   "sha256": "3a0e4129871d8b7e9afd337c2e5bc603de4c00c49573462145f72e37b6d09e47",
+   "bytes": 9837,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_current_trace.h": {
+   "sha256": "9ece2a7dd1d33eaab5f1139d09a5a39a02739532ba3758e9bde9a1f5481faf63",
+   "bytes": 17078,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_cutoff.h": {
+   "sha256": "c27ee8f0b2c4c3a7ff371adc29666649472de8d2e6866497227fd77a4b0a9416",
+   "bytes": 7935,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_engine.cpp": {
+   "sha256": "03c249f9369c24615b80936cdcd9b85f8cf90fdf9c6d1fe333a7faa7de752997",
+   "bytes": 183658,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_engine.h": {
+   "sha256": "74b812373b446f4c87bfb8199110226c5af448d42216a8ebb1b904727d7baa2a",
+   "bytes": 61448,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_filtered_endpoint.h": {
+   "sha256": "724ec8bfa6fe6e8f9bba8b2ca8c5bf9d28c48d7202033c34cb61f4dac96805ca",
+   "bytes": 3994,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_fs.h": {
+   "sha256": "1f6471d72043a981381e9e6754a54f383c2e7f95c3909d31da2ceed764c6a3cb",
+   "bytes": 2870,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_fs_host.cpp": {
+   "sha256": "fb383ab1c6de87fd0bcf3cf1b78d2a338fc629b0d253fa86572afbb740df4751",
+   "bytes": 23369,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_fs_host.h": {
+   "sha256": "2ab0f5ca7f97ab2793eb1b081aecb3b54ce58af5875e60457b8ad1f40bc8fceb",
+   "bytes": 8242,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_hal.h": {
+   "sha256": "cecf96b6d9840e7656f2cb68dd134f35cd65301f75e961ea96b0b1d89a405189",
+   "bytes": 12819,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_history.cpp": {
+   "sha256": "9983024c5cf75ed6053418420b6d1e03e75a336eca376540f7de0f6592edf284",
+   "bytes": 166,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_history.h": {
+   "sha256": "176bec85c9279aab7ea6aa9fb705529520de0e88b8de99e569a4935c95fbf5f5",
+   "bytes": 1832,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_i2c.h": {
+   "sha256": "7464e4e20ef9d1e11a9bf7897786de452fa0d6d4c81e8a89ab97c73386be0ee7",
+   "bytes": 1121,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_native_duty.h": {
+   "sha256": "12b7c9236d6812758a63fe80eb14d0fa7a009b3b0da40956ae2b19cb3bda1cae",
+   "bytes": 17578,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_pair_accept.h": {
+   "sha256": "2a4c4a855a659f284d1ad39c6701cd8f3666d7370cde574f1552707fd0325b37",
+   "bytes": 3672,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_pid.h": {
+   "sha256": "3f84beecec898bf2d7688e41f9c8c421974420ab41fc9193304e8ff8e5a5159e",
+   "bytes": 29714,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_profile.cpp": {
+   "sha256": "5e09c4d8e8315cc4fb3cafb8e3ac37e9ca0857769839a20caabea8e88d4f9944",
+   "bytes": 9400,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_profile.h": {
+   "sha256": "461561676484fd70c9a8a177c00bac791f2b28d366a0b796e8651ebf15ea73d0",
+   "bytes": 1748,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_qualification.h": {
+   "sha256": "1c5f3e2676d6ea421b0039ee13473d4d3e13ac7d6bbfdcc6cc8f18c3e1b29875",
+   "bytes": 3219,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_rate.h": {
+   "sha256": "9ab75d498b399945f2d6e1a3004f2c6ac0af8fcc7308ea5b9bc87ed84367df9e",
+   "bytes": 63481,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_recorder.cpp": {
+   "sha256": "2641134637154ed006e40ef21010684923876946bdfef94e041c48c287152e91",
+   "bytes": 3387,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_recorder.h": {
+   "sha256": "7257c0568cb3f4609ca26459cf5353717239af5391c3560e7c4812268c81cdbc",
+   "bytes": 2814,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_rfw_trace.h": {
+   "sha256": "9eb350a397e116eef1dfeca305b7746312c6693504afb004ce25f72e9ab88b91",
+   "bytes": 8219,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_sdlog.cpp": {
+   "sha256": "efb839650b18c34d0fab536388d24e03e6159a28e358d29de341643a734518db",
+   "bytes": 29130,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_sdlog.h": {
+   "sha256": "1e782b81431b31fe11b3bbefe8f2f4a359fe44432c298ad8fa0cd2f6b63cd884",
+   "bytes": 12034,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_simple_tune.inc": {
+   "sha256": "803246a874418ea70703ef541546dd292ef1b0041d6dbcbc1ed1ac17d9e486b0",
+   "bytes": 31855,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_slot.h": {
+   "sha256": "402db3c8ee3c84b183736db586d55fd0f0863d79eaff81ae922fa39d412c5b10",
+   "bytes": 5238,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_store.cpp": {
+   "sha256": "18bdaa191bd4bbb6f97b65ea17034e3af616fd96c4e37e24c67a8120911d2af5",
+   "bytes": 68235,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_store.h": {
+   "sha256": "5d724b65d33bf49de7f0906bb06f7e48e00024c388fec8bf2459c3160dfd5ef8",
+   "bytes": 12102,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_tune_diag.h": {
+   "sha256": "969b5ba112d2193f72105c3dbdd84af30c7bfebe087ceac149a08981e2db5990",
+   "bytes": 21830,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_tune_trace.h": {
+   "sha256": "a5f02d3b3b754810e476e0a80c06131edf02692bc3726b004afbcf1f2122f807",
+   "bytes": 8460,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_types.h": {
+   "sha256": "ffddcdd123cd0a38c50c53d5abf2bb48bdd2491745b10adc326d25b64ab9b910",
+   "bytes": 40631,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_core/src/pc_ui_backend.h": {
+   "sha256": "cfe8f6c7620788eca1c15b9011ecc8215ce418983bc9a03985afcf6bbe33265a",
+   "bytes": 8788,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/README.md": {
+   "sha256": "a6edc7b40040b773aad56869de22e4ce6587e27e7c88467008eb48f10d9e8cfa",
+   "bytes": 740,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/library.json": {
+   "sha256": "d827dd6df4831f3471c7ee356f00ee47bf97a75ee4ecd217b98c9954b70dd5d6",
+   "bytes": 363,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/src/pc_enroll.h": {
+   "sha256": "5c9f4e98cc64645f5441c2a2a8e2874c53a91a056affeeb43cb821e7b94a41d0",
+   "bytes": 7450,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/src/pc_enroll_store.h": {
+   "sha256": "d14688980d6b974c2b8831d5775f37bed81bb04b53a008d6a37a9c0efffd4cee",
+   "bytes": 8001,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/src/pc_now.h": {
+   "sha256": "dacc98880717c2e4da41c19b3a65a3c4cb30053331cc3c726983a11b25851e59",
+   "bytes": 4214,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/src/pc_now_main.h": {
+   "sha256": "ad6fb1b7aa656f6ccabb5de0888df6cd5841202f258f2561a3f3ed149fc0edcf",
+   "bytes": 6648,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/src/pc_ota.h": {
+   "sha256": "975d349fc13e35c99a66ca4157f1432479f88ad62664a747174194d42cb7e2e9",
+   "bytes": 4820,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/src/pc_ota_pull.h": {
+   "sha256": "ac6afadc89aa266108062db6143fc65ae1b47a0e891697f697b691b2d25c43bf",
+   "bytes": 49552,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/src/pc_provision.h": {
+   "sha256": "7088fbf649256badfd5c7362c95ee2a9028b27cc1911310565d8edbfa2d04630",
+   "bytes": 1040,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/src/pc_radio_arb.h": {
+   "sha256": "0203c922d8b89c25dc93b0ca2bddae0faf3d267e6d4671db9ebcf1f4c3a9fb30",
+   "bytes": 6004,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/src/pc_remote.h": {
+   "sha256": "1f48e2698c4e680018432fc27fdfd6612981eb92b9e5417b36d77145ead6ce76",
+   "bytes": 14862,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/src/pc_rfw.h": {
+   "sha256": "db03fbd4abb1b79c8b9b65c8b0f83624bc2c50e9eab517ee109a8995386a2763",
+   "bytes": 11596,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/src/pc_rfw_base.h": {
+   "sha256": "51629ded9ae64452918a5830610f84e72f68f14441e07f4a5013c7c22d4f9533",
+   "bytes": 5529,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/src/pc_rfw_cache.h": {
+   "sha256": "ce13fc9aeb75918444a25f23a2f1b83fd6b8d485e71a9896b7a4b2f90c794e91",
+   "bytes": 16403,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/src/pc_rfw_xfer.h": {
+   "sha256": "4a4e85839ffb0b13836d16effa528b2bafb234a55fee7717d655fdb3f1a4dd1b",
+   "bytes": 10816,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/src/pcr_adv.cpp": {
+   "sha256": "e85186d3c7afaef94fd24d998a073191af97d3225d02c18ad3b2bf99bd188cbb",
+   "bytes": 1437,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/src/pcr_button.cpp": {
+   "sha256": "77a9080c615a59765618871e29785cf386a51e7dc1839d4de0426342746e44af",
+   "bytes": 2398,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/src/pcr_button.h": {
+   "sha256": "437d5d726d0d8f2e0824816534e56eba595b70b321c733c1e798d1c870dddbcb",
+   "bytes": 2994,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/src/pcr_crypto.cpp": {
+   "sha256": "bcf7b7211c9e63078270f5cee2ac80df57a8f2bce5b15ee0bca87dba27624914",
+   "bytes": 5757,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/src/pcr_crypto.h": {
+   "sha256": "1bcd26eac9699ff8b003ac6ff8c355c4c966b4d5f7aa9879975f089e861f186f",
+   "bytes": 1896,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/src/pcr_main.cpp": {
+   "sha256": "37a6c5b9a457a5acfc9dfd6f736a5d492d89e1310111114fb6fea565d6959393",
+   "bytes": 15865,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/src/pcr_pair.cpp": {
+   "sha256": "9bf7503f3ab2aa8969eabb9a720aa4f2dc663689983080638151109a37239f39",
+   "bytes": 2399,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/src/pcr_pair.h": {
+   "sha256": "99585e80d05c28d615fe60b2ba575d69f08d4ac9cbc8b7f5526e2f5f18acafe8",
+   "bytes": 1528,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/src/pcr_remote.cpp": {
+   "sha256": "92bb8953a520760fc6751475da1e13e2c48558fd668f3a966755909c9e66bae6",
+   "bytes": 10984,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/src/pcr_store.cpp": {
+   "sha256": "ba1c55104a8533ea1af7e39b515302169e4ca0d29e1434b1b24272f5d26997b3",
+   "bytes": 2946,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/src/pcr_store.h": {
+   "sha256": "f8f25218899bbf9062b00ca668e35dbd039f779fb6bc3618688bf7a00a1ecfa7",
+   "bytes": 1629,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/src/pcr_wire.cpp": {
+   "sha256": "21d1cc6d692540d6afc72801c1ede0eb4ed461ee611fea3642d0f7f7bf5e169f",
+   "bytes": 3142,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/src/pcr_wire.h": {
+   "sha256": "fdb67cef932b1fbe7a1682f16da3495e3ece07c778725419217c48ee333c58d2",
+   "bytes": 2871,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/src/pcr_x25519.cpp": {
+   "sha256": "b2dab92243e955aafbda09f3a392c068a5d9a7fcfd3f7ee176a36f902594c14a",
+   "bytes": 4399,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_remote/src/pcr_x25519.h": {
+   "sha256": "08d948f1f2dab443e1b34b3ff6e1148dd5ee03dc7bdff7e3054542a45e18f0ab",
+   "bytes": 1554,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/README.md": {
+   "sha256": "17905b150d5bff9f2fc2684f1f1a0f030dbbdc86fcc6da3c36f53dec657f69c1",
+   "bytes": 678,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/library.json": {
+   "sha256": "13a6d213b731ab38b940bb6a22cdd6b526ae17889eaedadc52e5506bfed1ff20",
+   "bytes": 350,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/src/pc_font.cpp": {
+   "sha256": "f94d82e84195d77f2730db879e70ac0c2c682c24ebc6637a746dfeef14753424",
+   "bytes": 5114,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/src/pc_font.h": {
+   "sha256": "3ae3709edbc667515ba5df9a7103ed0480b1fcfe936fc3e9d8e988fc06cb6b35",
+   "bytes": 3036,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/src/pc_hostfb.h": {
+   "sha256": "0063dcd4f729d40540659ea51a9f6569dfa9cec988d1cb647c56dc3b52910ec7",
+   "bytes": 3211,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/src/pc_raw_touch.h": {
+   "sha256": "beaeccc96f683d34efbe480e088a9d04f37c1b0174621a937d8a20e8041adcfa",
+   "bytes": 6927,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/src/pc_renderer.h": {
+   "sha256": "25b2cd723d615dcc6fdcc2937a64311655b0e1375b314175d49ffc4c52c67513",
+   "bytes": 1439,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/src/pc_touch_map.h": {
+   "sha256": "69f7e57a5d21301d9f5d68f4ae3425e17de5a36369264341825588cac46ad10c",
+   "bytes": 2377,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/src/pc_touch_store.h": {
+   "sha256": "8718b31d1c70d15261cdfebe061f4daee1c006dc95b936ae24149bd62a27ab26",
+   "bytes": 4627,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/src/pc_touchcal.cpp": {
+   "sha256": "77eba41db161c60621f1d9eca7dbda72a63a991785f056533895c6fb97c1435d",
+   "bytes": 1562,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/src/pc_touchcal.h": {
+   "sha256": "75186c1b755aeb0f286fb273a42b78992ac8aa8f7d665311c3f8e96bf1cbd617",
+   "bytes": 742,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/src/pc_ui.h": {
+   "sha256": "f23395b02fd8c30040f8ec3a465ba4bd34e80f1e185b01606de5d6ab5d7190e8",
+   "bytes": 29600,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/src/ui_authoring.cpp": {
+   "sha256": "b366f97a33e61c20ec852350783fb161a58589b03a9b61d24db9fd6b8e8e6373",
+   "bytes": 11668,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/src/ui_autotune.cpp": {
+   "sha256": "9f0d1dd1527487c3625c96e4a71b7945b268cdb6bd456779dfd21fac62cff445",
+   "bytes": 11921,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/src/ui_catalog322.h": {
+   "sha256": "daf7e84c197654eaba7ff00dd9a4f4aade7e84298357297fc8bdb9e731bb610b",
+   "bytes": 11019,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/src/ui_core.cpp": {
+   "sha256": "8fb9bcf4bc13683ec1ae8e4d00d21019cc07f3b48ca1621cef7f180286dcdebe",
+   "bytes": 67344,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/src/ui_graph.cpp": {
+   "sha256": "352195d6261e186a3dbe22a295561da7b3f1cb224d0b9fda14aafb8f390b33e0",
+   "bytes": 10456,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/src/ui_ids.h": {
+   "sha256": "2c4ffcb194bc890e08e339db6a02fc4b6d1605b33e6dae9ce426285265a646c9",
+   "bytes": 5038,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/src/ui_modals.cpp": {
+   "sha256": "e6ba97c281ae6cd80639858a175637d1fcf6ccda49967dc0841861fef3cc8454",
+   "bytes": 26049,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/src/ui_numfmt.h": {
+   "sha256": "bee4d51dae6dc70419fcfef340dda4ff1aea4bca95f47cda7c44d8f33d34685f",
+   "bytes": 9870,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/src/ui_parameters.h": {
+   "sha256": "8b592a816d91ad4ee7523719b9a198e680cf6bf2af33667de8bf988e470d79b4",
+   "bytes": 8288,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/src/ui_raw_input.cpp": {
+   "sha256": "e6c64b8baa62488a4c88582b7ad523fa1648cc96e497cfc9ed0075166a984f55",
+   "bytes": 4368,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/src/ui_screens_a.cpp": {
+   "sha256": "3ff8c5372344968498d52d72a2de1e999112049f351912611e13fc45a1436290",
+   "bytes": 20811,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/src/ui_screens_b.cpp": {
+   "sha256": "a49daa8e12fb10cb01b31d9e61507398c383d1bf2ced5c5edda1e0cff10e903f",
+   "bytes": 18175,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/src/ui_screens_c.cpp": {
+   "sha256": "0c05d1e8378b5fc35ef2685f28f19b3e4f79f4007487c771996bf47af49b6b95",
+   "bytes": 28741,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/src/ui_screens_form.cpp": {
+   "sha256": "b0853b651ac9b242c44b36708fee2ef90377779dc82d4a318e4012f8b190504d",
+   "bytes": 27615,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/src/ui_settings322.cpp": {
+   "sha256": "0dc37756ac57d4d7335451bcbfb78cf168cca6c89c5bbdb9866bb129edefc3b5",
+   "bytes": 56570,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/src/ui_strings.h": {
+   "sha256": "06d16a86083b52ad16ed96cce9acc6b7279298347c512e68b0521187bd531f15",
+   "bytes": 52045,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/src/ui_theme.h": {
+   "sha256": "82a107d8e1fd001914e01adea55df023a8ed69e93a48fd842eb3a34fc5466d15",
+   "bytes": 6947,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/lib/pc_ui/src/ui_util.h": {
+   "sha256": "2befeea6c8a97598e9a8ff1732f24dc54976539e18b410f5f3520f2efc6034f3",
+   "bytes": 1464,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/platformio.ini": {
+   "sha256": "a5256e126522a292cdfabdeb3e6761b25aa5275670bd2bfdc4f587b81feb7d91",
+   "bytes": 987,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/LICENSE.esp-idf-v4.4.7": {
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "bytes": 11358,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/PROVENANCE.json": {
+   "sha256": "5705c043c09b4267f2ebbe2d467c3ed665656cf75f4994fb38fcc825a6654dad",
+   "bytes": 1491,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/README.md": {
+   "sha256": "3f4659a4c29ad73a591fc331b1e23a5bbdaf441a08fd4160c3195247e8a12f98",
+   "bytes": 1330,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/assembly.json": {
+   "sha256": "aa5b6ac211572c18709b7331b652ebaea1c349a01e73ad82e7cb5ac9dc06f4a7",
+   "bytes": 7754,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/esp_system/port/soc/esp32/highint_hdl.S": {
+   "sha256": "1b9d346c03d737011f8a125ee1ec0942d0d616541ee1f3d9b69f50917361155e",
+   "bytes": 17412,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/esp_system/port/soc/esp32/highint_hdl.S.vendor-v4.4.7": {
+   "sha256": "714c910757d8d3e8b23f035bb03e8ebe272eb48de76fd6385f1d412407e16c58",
+   "bytes": 17282,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/esp_system/port/soc/esp32/w1-direct-mask.patch": {
+   "sha256": "ef87e7242dfb43b03fcdee29392cde649ab6785dbff925677d0905fb91b1df7d",
+   "bytes": 600,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/ACCEPTED-CRYPTO.json": {
+   "sha256": "01485d8fe3782c08c90f01bcfff08a36920f996b6573720823e4d09f9885acfe",
+   "bytes": 171043,
+   "mode": "0o644",
+   "same_as_build_receipt": false
+  },
+  "firmware/main/sdk_overlay/tls/PROVENANCE.json": {
+   "sha256": "c58483fe430205affa2d11ef393e565db2d495bc4403e9c91a488d65336f8fce",
+   "bytes": 2560,
+   "mode": "0o644",
+   "same_as_build_receipt": false
+  },
+  "firmware/main/sdk_overlay/tls/VALID-OBJECT-REUSE.json": {
+   "sha256": "a6989526c065a8d3dd9071584da1f2bbcd11ca7667893463d9228ff8b6cfe0a1",
+   "bytes": 2383,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/accepted-assembly.json": {
+   "sha256": "c2f9550c1b7742ee9913bb7e28960f3b0d9442b026579e1b161c4ffa1e494e93",
+   "bytes": 8157,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/config_override.h": {
+   "sha256": "1e23fcf13147a04a0b792b91c3fa09f845f2c1c248b1bb80a7d3110aa7733515",
+   "bytes": 696,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/gate.ps1": {
+   "sha256": "cd68f42214449f9aa3a49e17362b45f13063476be0fec2bc4bfdf49255fb7b85",
+   "bytes": 1629,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/libmbedcrypto.a": {
+   "sha256": "aaa1786c699ae9282d22ad8a6cd4614b3e237898d5ef69340c91e183aceafdfc",
+   "bytes": 4239876,
+   "mode": "0o644",
+   "same_as_build_receipt": false
+  },
+  "firmware/main/sdk_overlay/tls/library/bignum_internal.h": {
+   "sha256": "f525175cc6520a40232a1d6bd0be5ccc90f50e447b693050390bc31348789a44",
+   "bytes": 3002,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/check_crypto_config.h": {
+   "sha256": "d195caa223a71a0a94b506e3b1df0a6faf325f225700b618bfbf91866809f03c",
+   "bytes": 2557,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/common.h": {
+   "sha256": "feaf8afb7f7dbb92d3fabd3a2bd8e1ed5fac71d7c0bfda87a121d4d59946673a",
+   "bytes": 14033,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/constant_time_internal.h": {
+   "sha256": "4ef8435725c092698a22dabb9067157402c254443f84b656da9bc364b025b2a7",
+   "bytes": 13445,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/constant_time_invasive.h": {
+   "sha256": "b9815a7c493a91d1b1d0d8bceed92415dec9132017c1854e2f88767bdbe87df5",
+   "bytes": 1181,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/debug.c": {
+   "sha256": "4ac74136fe9c15d691e14d84c335b56e01fac64c468dbc19ee7a7d7a2087a6cd",
+   "bytes": 11693,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/ecp_invasive.h": {
+   "sha256": "1605f4db394f0217c9767d166ad4679cb6cbb2eeec85af5f0317151fcb94a2cd",
+   "bytes": 2510,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/mps_common.h": {
+   "sha256": "ff34ffcaec614863d545b74d227952d5327038bfd14c96e7c19c4e4d56226671",
+   "bytes": 7310,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/mps_error.h": {
+   "sha256": "bdf857247917b234f0264500345f8a3025a2dfdb85c726c0480f4973bea4bd4a",
+   "bytes": 3159,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/mps_reader.h": {
+   "sha256": "5210c86b7808831d74d2a8425efab2b7286d4fedcaafbed6354e1311b2046bdd",
+   "bytes": 16990,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/mps_trace.h": {
+   "sha256": "a3f50e5620a829ac8781db1cf82c019609a4e210e1a8e5960295d926aa273051",
+   "bytes": 5552,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/net_sockets.c": {
+   "sha256": "0e67aa693e2f5ff0ffcb470dd6f572c1a26aaeed0d3b81bf6144cf5343032da9",
+   "bytes": 18091,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/psa_crypto_aead.h": {
+   "sha256": "4b04ffc71a94788d92a5ee931a6926f2dd2468b618b4c8a63dcbbd4e1975f1f0",
+   "bytes": 7249,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/psa_crypto_cipher.h": {
+   "sha256": "5f19e2899bb267a6f3bf919951b982e2addca1290bd7a8988e9e6495f6af1748",
+   "bytes": 14482,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/psa_crypto_core.h": {
+   "sha256": "5318888e50eede9f0b771c430ba778f19f0afb98805952f236c57b1b82aa9133",
+   "bytes": 20982,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/psa_crypto_driver_wrappers.h": {
+   "sha256": "81770b766f77aa8a842c7fc444427b2051af56b5b6733c2ff1f1731901629c8d",
+   "bytes": 7618,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/psa_crypto_ecp.h": {
+   "sha256": "bc36ab4f0af6af4f358b0f9bf8fa8161a95ff32786d9c1dfb00c2dbb80acb686",
+   "bytes": 10074,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/psa_crypto_hash.h": {
+   "sha256": "b31deac482df4c4527e3219cdf92e68c3737ca0ea29345ccd6d704484ece3190",
+   "bytes": 9486,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/psa_crypto_invasive.h": {
+   "sha256": "8368b283c04dcedabb44b84181ad0a2cc52352054715088fac8a0c6e448f538e",
+   "bytes": 2739,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/psa_crypto_its.h": {
+   "sha256": "880f792a1dce84f9fb661355d04dce8144b30f9dbc8ba22c2d0a697cd9605552",
+   "bytes": 6516,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/psa_crypto_mac.h": {
+   "sha256": "1d3d6bb5bcd2052ef8be653b3d7db5bd0fd31ce1a56380ee2bce27de98dc1d46",
+   "bytes": 11765,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/psa_crypto_random_impl.h": {
+   "sha256": "b5449d0d1c57f6349d734dccdb86a0fe8c499ef3c874f3f44e333b44055690e5",
+   "bytes": 6523,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/psa_crypto_rsa.h": {
+   "sha256": "f0aee3ce668f2ef4d8369985ca9ea11c61f886df6d48c5e539c2763d12f9b3d6",
+   "bytes": 9587,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/psa_crypto_se.h": {
+   "sha256": "78b6513fd6c39cbdf4eec1394ba2217049a3ef133655c14dff534d2f5bd16388",
+   "bytes": 6502,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/psa_crypto_slot_management.h": {
+   "sha256": "eb3ce308c1230bffef9aaeb65ef978159830e6b16f5178a7a4039d7dd6d8c073",
+   "bytes": 7621,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/psa_crypto_storage.h": {
+   "sha256": "9721fc7378dfeef38fcc8fb370f5abf080ad5b0a5f899129ef99f4a168a74d13",
+   "bytes": 15170,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/ssl_cache.c": {
+   "sha256": "ae9ffee5e76f09d461e3536c9301b08af6636f09db5c329d3502ad40af8946a4",
+   "bytes": 8735,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/ssl_ciphersuites.c": {
+   "sha256": "89b7cd5658da58afc4df5efd04647c81f3869e5574c35c5e5b32e64b332e9cd6",
+   "bytes": 102657,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/ssl_cli.c": {
+   "sha256": "122d8e8198091bee8be505987a2bfbc4ac387889a602d8cf0b4b78d64557cf1a",
+   "bytes": 152841,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/ssl_cookie.c": {
+   "sha256": "a1241351db2618078da95968809cf8cda9271a5aed60baa836cf039bb04d0d87",
+   "bytes": 6618,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/ssl_msg.c": {
+   "sha256": "0d424c196bec5d3975770d4cec91a320e817dae1b505e9d5e37bdb93ae94ad18",
+   "bytes": 204502,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/ssl_srv.c": {
+   "sha256": "c18b4f3bcd5af0e98f52b7768a1ebd7dcd66db9263c1c088d1176badd188cecf",
+   "bytes": 163543,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/ssl_ticket.c": {
+   "sha256": "6a74a69925b3d493174878a63f4cb902704b23c123bc1a3172dd3227815ad11e",
+   "bytes": 12076,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/ssl_tls.c": {
+   "sha256": "5b3a413bc4c14a4c3d6df543b391034f661c5e4e734886da0e62efab5acb4c2a",
+   "bytes": 242326,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/ssl_tls13_keys.c": {
+   "sha256": "67d21256cbda8f10203eae8d765fcc85df8b6e1ce44f0bd43eae54cc002b7ecd",
+   "bytes": 11852,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/library/ssl_tls13_keys.h": {
+   "sha256": "d17d4159ee45601e8eacb66b1c01e0df9738b55493881ac08f6372caceb83314",
+   "bytes": 10930,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/mbedtls_debug.c": {
+   "sha256": "9cf0451b7f134ee96d0486bf757fea646b7cd46b29ff4bb246435c149e9628cc",
+   "bytes": 2606,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/sdkconfig.before.h": {
+   "sha256": "93480847ddf04cf0bb3c1e2aba1b0707eca15ec4d5acdba93a0b3dce32be2241",
+   "bytes": 40010,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/stock-libmbedtls_2.a": {
+   "sha256": "cee9d3f3941247316241e31e3bb327727be8fd776fc04d39bce3af6e6f76bad2",
+   "bytes": 1251802,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/sdk_overlay/tls/tls-abi.c": {
+   "sha256": "09a8366dcb2bb480ba241274da0ac61ca389e865c1097a31fc160554563b0673",
+   "bytes": 840,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/src/board_profile.h": {
+   "sha256": "d88f8cf780b15bb4b7dfd8f7eb7ef65374342d0417dd64a3da636f87f2b8bd01",
+   "bytes": 1060,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/src/main.cpp": {
+   "sha256": "d5e3736b696a89e73dc19fe4ffe52069096eec2aebcd684e069ddff0e5b0f3cf",
+   "bytes": 34233,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/src/native_qualification.h": {
+   "sha256": "8ac04921fe9803a6c36eb7d86097850b5842d9b0c0b36414e9cfca11954d85d6",
+   "bytes": 6066,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/src/ota_boot_guard.h": {
+   "sha256": "5ecabeffdfff1efab02d2915a942a71dfb6562a75f972cf4955b048554a37a39",
+   "bytes": 2717,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/src/ota_ca_bundle.h": {
+   "sha256": "b662169cad18224a819d297985fad52691153589ceefc244196a322f318faf0e",
+   "bytes": 11035,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/src/ota_cooperation.h": {
+   "sha256": "283f10ad68b4422f4438beeed00caac99e9361cdf4cda156effb127fff0a94d2",
+   "bytes": 1898,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/src/ota_feed_config.h": {
+   "sha256": "ccb077a8e78f5f85de7bc5d5954a80d9a49709e946a4d5977e998f793d9c0098",
+   "bytes": 777,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/src/ota_radio.h": {
+   "sha256": "d97bb5373da815db5adf7a1299bd92fa45689bf1cd2db47d02c37b45c5dbe63d",
+   "bytes": 5550,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/src/ota_roots.h": {
+   "sha256": "1098b12f38fa1018b3fc705d55fa0d62913593d945771c60ad4ef6bd16ebcc52",
+   "bytes": 8435,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/src/pc_maint.h": {
+   "sha256": "504aab1d62c36258decba58b2e2d217c3f7955db8be362b6afb5ef74df9a60c1",
+   "bytes": 3094,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/src/product_version.h": {
+   "sha256": "fce2e4d631c2eca4548bf6759776d2de1f80186a0642b7d2242fd6bb57930c7b",
+   "bytes": 10108,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/src/r322_native.h": {
+   "sha256": "5985531c34915ed026fd33962001308992bd6b77da26244490d8949cfd320108",
+   "bytes": 43386,
+   "mode": "0o644",
+   "same_as_build_receipt": false
+  },
+  "firmware/main/src/r3_ble_test.h": {
+   "sha256": "8916f7fb5f24d837ee31d5937451bc397ee641ddfb6d51c49516692219db2c96",
+   "bytes": 1567,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/src/r3_native.h": {
+   "sha256": "8e72321b5be79d1d15f9c9196c5fb73d008ee47bb40b918a4b760798d140f410",
+   "bytes": 23866,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/src/remote_version.h": {
+   "sha256": "68a0d9f4de6291f3b300ee145dae511da0c3a9b0a0be771c3e15ccc7a56cf363",
+   "bytes": 572,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/src/sd_bus.h": {
+   "sha256": "b6accc7581ab95af3a35937f0d64469a3f80142ae211ad061940a8e65313f9b6",
+   "bytes": 6256,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/src/sd_cache_fs.h": {
+   "sha256": "1e294427fd130eca87c93e4eef2630b7f73bce170b545fc00799e2a5893c2244",
+   "bytes": 6160,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/src/sd_logger_glue.h": {
+   "sha256": "edec30bd6975664eeebe6e0a5faf118ca45d1aeb39b5487d7cd594d748018295",
+   "bytes": 1140,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/src/sd_volume_native.h": {
+   "sha256": "59dc926918aa55f1b57316c96346097eb9b322088a3b5d9988c4652ba10f842c",
+   "bytes": 1602,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/src/sdlog_native.h": {
+   "sha256": "a5b4b524f1f4b4fb15118aba56d48badaf75983635a59260fff8ce21ca25364e",
+   "bytes": 6695,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/src/sdlog_posix_sink.h": {
+   "sha256": "9a709bce903f9c69557f33d51bac7caef4db4266031f46ffb8ee10bddb2606a9",
+   "bytes": 3588,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/src/servo_hal.h": {
+   "sha256": "5cf065c7ee1a8d69e505ef886d9d4d524c2e2f5dcfee262345cac5907996e9ed",
+   "bytes": 45226,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/src/servo_neutral_rmt.h": {
+   "sha256": "2ef3b88041ab2eb34f050ad226305521cfa8038051925be9cdf4e85f1f4c6144",
+   "bytes": 2273,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/src/servo_trial_rmt.h": {
+   "sha256": "bfdf7d8c062a27520cf42b4bb1151122063824bc771d478262786d5926149028",
+   "bytes": 3701,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/src/touch_emulation.h": {
+   "sha256": "19dfca0eecfb87fbc5d3d463ef7e698dbea6fb731ba24342924639660b776877",
+   "bytes": 6139,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/src/xiao.cpp": {
+   "sha256": "3898b3c0c50ca98822aeb78aa5157fad518887a0679b160a71a3ce7eda4e33c9",
+   "bytes": 50,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/tools/build/build_firmware.py": {
+   "sha256": "a60f1c24b9f33ffe20ea374e7b924978bc6ecb4f19145bfea7ca86cadd942d8d",
+   "bytes": 5736,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/tools/build/overlay_extra.py": {
+   "sha256": "419bab37e352df292856ea5a9b1b81e6e5b518d26bb53afb1cab37facdeb6ea9",
+   "bytes": 3663,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/tools/build/platformio.lock.txt": {
+   "sha256": "539ca5e288f8cb5d60e905907e3ead56dc5ba41b5b98449e02e1326059680c31",
+   "bytes": 4360,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/tools/build/requirements.lock.txt": {
+   "sha256": "bcee38e89c477c79c04726e51aded7cd610d37bdf74ff84ccdf496ea5053a88a",
+   "bytes": 466,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/main/tools/build/tls_extra.py": {
+   "sha256": "b7264270665efa949d13837a3b61738b0e2cb8325b435c9396e91290a9f6dee0",
+   "bytes": 1329,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/LGPL-LINKING-PERMISSION.txt": {
+   "sha256": "c189651fb300da5cf40a9ee5c45098b606f55a44caf768000c323a89a1c625e8",
+   "bytes": 1515,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/LICENSE": {
+   "sha256": "ffcca38841adb694b6f380647e15f17c446a4d1656fed51a1e2041d064c94cc8",
+   "bytes": 4563,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/NOTICE": {
+   "sha256": "d565976bbbfc7774740e67b9b8bf9189ab4291f058487e09e8721b2e30793dfc",
+   "bytes": 538,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/README.md": {
+   "sha256": "a6edc7b40040b773aad56869de22e4ce6587e27e7c88467008eb48f10d9e8cfa",
+   "bytes": 740,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/library.json": {
+   "sha256": "d827dd6df4831f3471c7ee356f00ee47bf97a75ee4ecd217b98c9954b70dd5d6",
+   "bytes": 363,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/src/pc_enroll.h": {
+   "sha256": "919504a367b6f4794de46cb0724225481df50c202b1bb62a0784f555a95e2be2",
+   "bytes": 7091,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/src/pc_enroll_store.h": {
+   "sha256": "aa54eb252a2beb0531ff19750c7f19285222a68507f1d0879882965461a2837d",
+   "bytes": 7610,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/src/pc_now.h": {
+   "sha256": "3b785b3d0a234fc4c2037d5f39a71c3627597c2f6efe0de3f56c69b6428c7ae0",
+   "bytes": 3860,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/src/pc_now_main.h": {
+   "sha256": "cdd0f26465b4595e27ff4892d3fc777dbbcb4daf9ded7a66f987d93bfd6b28c1",
+   "bytes": 4551,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/src/pc_ota.h": {
+   "sha256": "975d349fc13e35c99a66ca4157f1432479f88ad62664a747174194d42cb7e2e9",
+   "bytes": 4820,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/src/pc_ota_pull.h": {
+   "sha256": "e3da56e95417c2f424594262ff1c27d1a3e839e9679026cd77a9ff0eb3e9a546",
+   "bytes": 41747,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/src/pc_provision.h": {
+   "sha256": "7088fbf649256badfd5c7362c95ee2a9028b27cc1911310565d8edbfa2d04630",
+   "bytes": 1040,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/src/pc_radio_arb.h": {
+   "sha256": "9ca47e4f946a63c07f25ec7eeae7e2d322a7631c42d9febef6b7f696181cacde",
+   "bytes": 5940,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/src/pc_remote.h": {
+   "sha256": "1f48e2698c4e680018432fc27fdfd6612981eb92b9e5417b36d77145ead6ce76",
+   "bytes": 14862,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/src/pc_rfw.h": {
+   "sha256": "08c4b4bd792eceb8bea995cb9c0838b085991f37c0f0a22f4082da469f6ba063",
+   "bytes": 11405,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/src/pc_rfw_base.h": {
+   "sha256": "680772110ad8249711eb130e63fb35c53dfd86aad2b0c8fb3e6b580c336e2792",
+   "bytes": 4819,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/src/pc_rfw_cache.h": {
+   "sha256": "c90180361f94d631cea7b91d3f0552cee60ec289d625cdaf512b13f705de9992",
+   "bytes": 12574,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/src/pc_rfw_xfer.h": {
+   "sha256": "4a4e85839ffb0b13836d16effa528b2bafb234a55fee7717d655fdb3f1a4dd1b",
+   "bytes": 10816,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/src/pcr_adv.cpp": {
+   "sha256": "e85186d3c7afaef94fd24d998a073191af97d3225d02c18ad3b2bf99bd188cbb",
+   "bytes": 1437,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/src/pcr_button.cpp": {
+   "sha256": "77a9080c615a59765618871e29785cf386a51e7dc1839d4de0426342746e44af",
+   "bytes": 2398,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/src/pcr_button.h": {
+   "sha256": "437d5d726d0d8f2e0824816534e56eba595b70b321c733c1e798d1c870dddbcb",
+   "bytes": 2994,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/src/pcr_crypto.cpp": {
+   "sha256": "bcf7b7211c9e63078270f5cee2ac80df57a8f2bce5b15ee0bca87dba27624914",
+   "bytes": 5757,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/src/pcr_crypto.h": {
+   "sha256": "1bcd26eac9699ff8b003ac6ff8c355c4c966b4d5f7aa9879975f089e861f186f",
+   "bytes": 1896,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/src/pcr_main.cpp": {
+   "sha256": "37a6c5b9a457a5acfc9dfd6f736a5d492d89e1310111114fb6fea565d6959393",
+   "bytes": 15865,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/src/pcr_pair.cpp": {
+   "sha256": "9bf7503f3ab2aa8969eabb9a720aa4f2dc663689983080638151109a37239f39",
+   "bytes": 2399,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/src/pcr_pair.h": {
+   "sha256": "99585e80d05c28d615fe60b2ba575d69f08d4ac9cbc8b7f5526e2f5f18acafe8",
+   "bytes": 1528,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/src/pcr_remote.cpp": {
+   "sha256": "92bb8953a520760fc6751475da1e13e2c48558fd668f3a966755909c9e66bae6",
+   "bytes": 10984,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/src/pcr_store.cpp": {
+   "sha256": "ba1c55104a8533ea1af7e39b515302169e4ca0d29e1434b1b24272f5d26997b3",
+   "bytes": 2946,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/src/pcr_store.h": {
+   "sha256": "f8f25218899bbf9062b00ca668e35dbd039f779fb6bc3618688bf7a00a1ecfa7",
+   "bytes": 1629,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/src/pcr_wire.cpp": {
+   "sha256": "21d1cc6d692540d6afc72801c1ede0eb4ed461ee611fea3642d0f7f7bf5e169f",
+   "bytes": 3142,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/src/pcr_wire.h": {
+   "sha256": "fdb67cef932b1fbe7a1682f16da3495e3ece07c778725419217c48ee333c58d2",
+   "bytes": 2871,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/src/pcr_x25519.cpp": {
+   "sha256": "b2dab92243e955aafbda09f3a392c068a5d9a7fcfd3f7ee176a36f902594c14a",
+   "bytes": 4399,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/lib/pc_remote/src/pcr_x25519.h": {
+   "sha256": "08d948f1f2dab443e1b34b3ff6e1148dd5ee03dc7bdff7e3054542a45e18f0ab",
+   "bytes": 1554,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/platformio.ini": {
+   "sha256": "66f3d93bb947994ada71fc483ca81785db47968ba3e9d7c30899a8c4742e5b97",
+   "bytes": 1424,
+   "mode": "0o644",
+   "same_as_build_receipt": false
+  },
+  "firmware/remote/remote/xiao_remote/src/now_main.cpp": {
+   "sha256": "1381fc2f0f4830ba8eac42cde92b6b9389316b264ae121d38d7ca5513b795cd7",
+   "bytes": 23041,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/src/ota_boot_guard.h": {
+   "sha256": "5ecabeffdfff1efab02d2915a942a71dfb6562a75f972cf4955b048554a37a39",
+   "bytes": 2717,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/src/ota_boot_guard_c3.h": {
+   "sha256": "4f4d4654e7925462f9408e0c486d85627d64cbc82913ef00830056e199f94047",
+   "bytes": 2583,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/src/pcboot_rwdt_c3.c": {
+   "sha256": "28758785a1cb34c635ca389b63bdfe50a63788b5f530ad4538c0f1de55e253f0",
+   "bytes": 976,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/src/remote_c3_version.h": {
+   "sha256": "280e33afc79baf885039ffadf7bfe187cb8a3939863768a6ba7f9dba620d02b9",
+   "bytes": 1275,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/src/remote_version.h": {
+   "sha256": "ec61ca00be710c220f0e84670a2eb803bf4b3db55e55293238013a8a17d0d25c",
+   "bytes": 1371,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/src/xiao.cpp": {
+   "sha256": "3898b3c0c50ca98822aeb78aa5157fad518887a0679b160a71a3ce7eda4e33c9",
+   "bytes": 50,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/tools/build/build_firmware.py": {
+   "sha256": "a60f1c24b9f33ffe20ea374e7b924978bc6ecb4f19145bfea7ca86cadd942d8d",
+   "bytes": 5736,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/tools/build/platformio.lock.txt": {
+   "sha256": "539ca5e288f8cb5d60e905907e3ead56dc5ba41b5b98449e02e1326059680c31",
+   "bytes": 4360,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  },
+  "firmware/remote/tools/build/requirements.lock.txt": {
+   "sha256": "bcee38e89c477c79c04726e51aded7cd610d37bdf74ff84ccdf496ea5053a88a",
+   "bytes": 466,
+   "mode": "0o644",
+   "same_as_build_receipt": true
+  }
+ }
+}

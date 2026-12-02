@@ -1,0 +1,9 @@
+{
+  "name": "pc_core",
+  "version": "0.1.0",
+  "frameworks": "*",
+  "platforms": "*",
+  "dependencies": {
+    "pc_remote": "*"
+  }
+}

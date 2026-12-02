@@ -1,0 +1,35 @@
+{
+ "schema": "sdk-overlay-provenance/1",
+ "vendor_source": {
+  "url": "https://raw.githubusercontent.com/espressif/esp-idf/v4.4.7/components/esp_system/port/soc/esp32/highint_hdl.S",
+  "sha256": "714c910757d8d3e8b23f035bb03e8ebe272eb48de76fd6385f1d412407e16c58",
+  "license": "Apache-2.0",
+  "license_url": "https://raw.githubusercontent.com/espressif/esp-idf/v4.4.7/LICENSE",
+  "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+ },
+ "original_binary": {
+  "package": "framework-arduinoespressif32 3.20017.241212+sha.dcc1105b",
+  "archive": "tools/sdk/esp32/lib/libesp_system.a",
+  "archive_sha256": "ad9940b6ddd60b3c0a45e3127cced30b09572396824520a63cbc88a47426194b",
+  "member": "highint_hdl.S.obj",
+  "member_sha256": "ac3a8bbd36e9471a2a566ea6039934e5961f8bbb9afc4f6ed835c67a055c46aa"
+ },
+ "assembly": {
+  "sdkconfig_variant": "qio_qspi",
+  "sdkconfig_sha256": "93480847ddf04cf0bb3c1e2aba1b0707eca15ec4d5acdba93a0b3dce32be2241",
+  "driver_sha256": "adaee963c4ff7607c44a30edf2e906bef99e9be6e204f1da5d0608aebe098c14",
+  "cc1_sha256": "d31d2276deba6f7e3c243301347bd3c06a2dc330a0dda4a5f7421e724d19f1b4",
+  "as_sha256": "c16f20183ec0b6665b50b861eec1c64accad53e3a3ccfb6ef4cc2df2ef98819c",
+  "flags": [
+   "-mlongcalls",
+   "-ggdb",
+   "-DESP_PLATFORM",
+   "-D_GNU_SOURCE"
+  ],
+  "unpatched_reproduction": {
+   "sha256": "51839e81969fe292c21bb699a35920c201448bb13d1ca269c577da32a5bc8d70",
+   "also_equal_under": "qout_qspi"
+  },
+  "recipe": "assembly.json"
+ }
+}

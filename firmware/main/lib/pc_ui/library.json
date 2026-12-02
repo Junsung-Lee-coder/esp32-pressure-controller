@@ -1,0 +1,11 @@
+{
+  "name": "pc_ui",
+  "version": "1.0.0",
+  "description": "Korean touch GUI for the pressure controller (320x240 landscape): pure logic + Renderer interface, subset bitmap font, partial redraw. No GPIO, no Arduino dependency.",
+  "keywords": "ui, touch, korean, tft",
+  "frameworks": "*",
+  "platforms": "*",
+  "build": {
+    "srcDir": "src"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "mechanism": "공식 IDF4.4.7 ASYMMETRIC_CONTENT_LEN 지원으로 RX16KiB 유지/TX4KiB 기본값을 일관된 private TLS closure에 적용합니다. 실제 설정의 상주 I/O allocation 12KiB를 줄입니다. CA/hostname/시간/검증/ECP/PKI/allocator 자체는 변경하지 않습니다.",
+  "actual_sdk_stock_tls": {
+    "path": "<private-workspace>/pressure-ota-product-first-20261108/consumer-pairing-fix/c108-signature-heap-repair-v1/source104/sdk_overlay/tls/stock-libmbedtls_2.a",
+    "bytes": 1251802,
+    "sha256": "cee9d3f3941247316241e31e3bb327727be8fd776fc04d39bce3af6e6f76bad2"
+  },
+  "accepted_crypto_archive": {
+    "path": "<private-workspace>/pressure-ota-product-first-20261108/consumer-pairing-fix/c108-signature-heap-repair-v1/source104/sdk_overlay/tls/libmbedcrypto.a",
+    "bytes": 4239876,
+    "sha256": "e95870945a15e9002e276b9f6cae3552ba01beae6e534fc567abf167ea93fc1b"
+  },
+  "accepted_crypto_proof": {
+    "path": "<private-workspace>/pressure-ota-product-first-20261108/consumer-pairing-fix/c104-handshake-cause-diagnostic-v1/results/native-selected/files/CRYPTO-OVERLAY.json",
+    "bytes": 171843,
+    "sha256": "da3ad577b9e30bbe385272c0e90b3939b1689f598d44017033974311a7a71b16"
+  },
+  "native_assembly": {
+    "path": "<private-workspace>/pressure-ota-product-first-20261108/consumer-pairing-fix/c104-handshake-cause-diagnostic-v1/source104/sdk_overlay/assembly.json",
+    "bytes": 7754,
+    "sha256": "aa5b6ac211572c18709b7331b652ebaea1c349a01e73ad82e7cb5ac9dc06f4a7"
+  },
+  "official_kconfig": {
+    "path": "<private-workspace>/pressure-ota-product-first-20261108/consumer-pairing-fix/c108-signature-heap-repair-v1/research/idf447-mbedtls-Kconfig",
+    "bytes": 39597,
+    "sha256": "29bd476017d5caab5ce271cbb5dfe42637586d2034334df83f6d0b072801a020"
+  },
+  "official_port": {
+    "path": "<private-workspace>/pressure-ota-product-first-20261108/consumer-pairing-fix/c108-signature-heap-repair-v1/research/idf447-mbedtls_debug.c",
+    "bytes": 2606,
+    "sha256": "9cf0451b7f134ee96d0486bf757fea646b7cd46b29ff4bb246435c149e9628cc"
+  },
+  "pinned_mbedtls": {
+    "path": "<private-workspace>/pressure-ota-product-first-20261108/consumer-pairing-fix/c108-tls-live-ram-repair-v1/research/mbedtls-2b8e772.tar.gz",
+    "bytes": 3993927,
+    "sha256": "7c47e87902c9153706fc469a5f7b609bd67c02e00e4ac3c977137bc74b5507d9"
+  },
+  "future_normal108": "같은 shared SDK TLS/private-header 변화에 한정한 source delta입니다. normal108 source-tree clone/native/ZIP/relink/GUI/publisher는 없고 normal108H HELD입니다."
+}

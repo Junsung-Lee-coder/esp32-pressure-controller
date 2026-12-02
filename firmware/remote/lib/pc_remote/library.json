@@ -1,0 +1,11 @@
+{
+  "name": "pc_remote",
+  "version": "1.0.0",
+  "description": "Portable BLE remote protocol core (broadcast-only, SAS pairing, authenticated PRESS events). Pure C++11, shared by the ESP32 main unit and the XIAO ESP32S3 remote.",
+  "keywords": "ble, remote, hmac, x25519, pairing",
+  "frameworks": "*",
+  "platforms": "*",
+  "build": {
+    "srcDir": "src"
+  }
+}
